@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% block title %}Edit Blog - VulnaBlog{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto">
+    <div class="bg-slate-800/50 backdrop-blur-sm rounded-2xl p-8 subtle-glow border border-slate-700">
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold gradient-text mb-4">
+                <i class="fas fa-edit mr-3"></i>Edit Blog Post
+            </h1>
+            <p class="text-gray-300">Update your thoughts ✨</p>
+        </div>
+
+        <form method="POST" class="space-y-6">
+            {% csrf_token %}
+            
+            <div>
+                <label for="{{ form.title.id_for_label }}" class="block text-sm font-medium text-gray-300 mb-2">
+                    <i class="fas fa-heading mr-2"></i>Title
+                </label>
+                {{ form.title }}
+                {% if form.title.errors %}
+                    <div class="text-red-400 text-sm mt-1">{{ form.title.errors }}</div>
+                {% endif %}
+            </div>
+
+            <div>
+                <label for="{{ form.content.id_for_label }}" class="block text-sm font-medium text-gray-300 mb-2">
+                    <i class="fas fa-edit mr-2"></i>Content
+                </label>
+                {{ form.content }}
+                {% if form.content.errors %}
+                    <div class="text-red-400 text-sm mt-1">{{ form.content.errors }}</div>
+                {% endif %}
+                <p class="text-sm text-gray-400 mt-2">
+                    <i class="fas fa-info-circle mr-1"></i>You can use HTML tags to format your content
+                </p>
+            </div>
+
+            <div>
+                <label for="{{ form.tags.id_for_label }}" class="block text-sm font-medium text-gray-300 mb-2">
+                    <i class="fas fa-tags mr-2"></i>Tags
+                </label>
+                {{ form.tags }}
+                {% if form.tags.errors %}
+                    <div class="text-red-400 text-sm mt-1">{{ form.tags.errors }}</div>
+                {% endif %}
+                <p class="text-sm text-gray-400 mt-2">
+                    <i class="fas fa-info-circle mr-1"></i>Separate tags with commas (e.g., tech, programming, web)
+                </p>
+            </div>
+
+            <div class="flex space-x-4 pt-6">
+                <button type="submit" class="flex-1 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 px-6 py-3 rounded-lg font-medium transition-all subtle-glow">
+                    <i class="fas fa-save mr-2"></i>Update Blog Post
+                </button>
+                <a href="{% url 'blog_detail' blog.pk %}" class="px-6 py-3 bg-slate-700 hover:bg-slate-600 rounded-lg font-medium transition-colors">
+                    <i class="fas fa-times mr-2"></i>Cancel
+                </a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

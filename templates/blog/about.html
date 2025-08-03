@@ -1,0 +1,117 @@
+{% extends 'base.html' %}
+
+{% block title %}About - VulnaBlog{% endblock %}
+
+{% block content %}
+<div class="max-w-4xl mx-auto">
+    <div class="glass-effect rounded-2xl p-8 subtle-glow">
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold gradient-text mb-4">
+                <i class="fas fa-info-circle mr-3"></i>About VulnaBlog
+            </h1>
+            <p class="text-gray-300">Learn about this educational platform</p>
+        </div>
+
+        
+            <!-- Purpose Section -->
+            <div>
+                <h2 class="text-2xl font-bold gradient-text mb-4">
+                    <i class="fas fa-graduation-cap mr-2"></i>Educational Purpose
+                </h2>
+                <p class="text-gray-300 mb-4">
+                    VulnaBlog is designed to help security professionals, developers, and students understand 
+                    common web application vulnerabilities in a controlled environment.
+                </p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-slate-800 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-blue-400 mb-3">
+                            <i class="fas fa-bug mr-2"></i>Vulnerability Testing
+                        </h3>
+                        <p class="text-gray-300">
+                            Practice identifying and exploiting common web vulnerabilities in a safe environment.
+                        </p>
+                    </div>
+                    <div class="bg-slate-800 rounded-lg p-6">
+                        <h3 class="text-lg font-semibold text-purple-400 mb-3">
+                            <i class="fas fa-shield-alt mr-2"></i>Security Learning
+                        </h3>
+                        <p class="text-gray-300">
+                            Understand how vulnerabilities work and learn proper mitigation techniques.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div>
+                <h2 class="text-2xl font-bold gradient-text mb-4">
+                    <i class="fas fa-star mr-2"></i>Features
+                </h2>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span class="text-gray-300">User authentication system</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span class="text-gray-300">Blog creation and management</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span class="text-gray-300">Comment system</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span class="text-gray-300">Search and filtering</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span class="text-gray-300">User profiles</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <i class="fas fa-check text-green-400"></i>
+                        <span class="text-gray-300">Responsive design</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technology Stack -->
+            <div>
+                <h2 class="text-2xl font-bold gradient-text mb-4">
+                    <i class="fas fa-code mr-2"></i>Technology Stack
+                </h2>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="bg-slate-800 rounded-lg p-4 text-center">
+                        <i class="fab fa-python text-3xl text-blue-400 mb-2"></i>
+                        <h3 class="font-semibold text-white">Django</h3>
+                        <p class="text-gray-400 text-sm">Python Web Framework</p>
+                    </div>
+                    <div class="bg-slate-800 rounded-lg p-4 text-center">
+                        <i class="fas fa-database text-3xl text-purple-400 mb-2"></i>
+                        <h3 class="font-semibold text-white">PostgreSQL</h3>
+                        <p class="text-gray-400 text-sm">Database</p>
+                    </div>
+                    <div class="bg-slate-800 rounded-lg p-4 text-center">
+                        <i class="fab fa-css3-alt text-3xl text-blue-400 mb-2"></i>
+                        <h3 class="font-semibold text-white">Tailwind CSS</h3>
+                        <p class="text-gray-400 text-sm">Styling Framework</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Disclaimer -->
+            <div class="bg-yellow-900/30 border border-yellow-700 rounded-lg p-6">
+                <div class="flex items-center mb-4">
+                    <i class="fas fa-exclamation-circle text-yellow-400 text-2xl mr-3"></i>
+                    <h2 class="text-xl font-bold text-yellow-400">Disclaimer</h2>
+                </div>
+                <p class="text-gray-300">
+                    This application is provided for educational purposes only. The developers are not responsible 
+                    for any misuse of this application or any damage caused by its use. Always use this application 
+                    in a controlled, isolated environment.
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
